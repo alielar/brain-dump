@@ -1,0 +1,30 @@
+{
+  "name": "brain-dump",
+  "version": "0.1.2",
+  "description": "Turns a long dictated prompt (100 words or more) into a clear, structured prompt with Haiku 5.5 before the session's model reads it; the original dictation travels along so nothing is lost",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "minWords": {
+      "type": "number",
+      "description": "A prompt with at least this many words is treated as a brain dump and structured first",
+      "default": 100,
+      "title": "Words before a prompt counts as a brain dump"
+    },
+    "mode": {
+      "type": "string",
+      "description": "go: Claude shows the structured prompt in a few lines and starts at once · confirm: Claude shows it and waits for your go",
+      "default": "go",
+      "options": [
+        "go",
+        "confirm"
+      ],
+      "title": "After structuring: start at once (go) or wait for your go (confirm)"
+    }
+  },
+  "license": "MIT",
+  "author": {
+    "name": "alielar",
+    "url": "https://github.com/alielar"
+  },
+  "repository": "https://github.com/alielar/brain-dump"
+}

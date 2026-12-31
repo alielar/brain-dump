@@ -1,0 +1,14 @@
+{
+  "name": "brain-dump",
+  "description": "The brain-dump mod for Claude Code",
+  "owner": {
+    "name": "alielar"
+  },
+  "plugins": [
+    {
+      "name": "brain-dump",
+      "source": "./",
+      "description": "Turns long dictated prompts into a clear Goal, Facts and Done when before Claude reads them"
+    }
+  ]
+}
